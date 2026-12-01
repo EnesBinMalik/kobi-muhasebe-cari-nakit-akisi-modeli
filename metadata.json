@@ -1,0 +1,6 @@
+{
+  "name": "KOBİ Ön Muhasebe, Cari ve Nakit Akışı Takip Modeli",
+  "description": "KOBİ ve serbest hizmet sağlayıcılar için 5 sayfalı Excel ön muhasebe, cari hesap, fatura, vade yaşlandırma, ay sonu mutabakat ve nakit akışı modeli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
