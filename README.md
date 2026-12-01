@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/01-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Enes Öztürk elmas imzalı kapak" width="100%">
+<img src="docs/01-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Enes Öztürk imzalı kapak" width="100%">
 
 # KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ
 
@@ -11,12 +11,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6-3178C6?logo=typescript&logoColor=white&style=for-the-badge)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white&style=for-the-badge)](https://vite.dev/)
 
-[![Elmas İmzalı](https://img.shields.io/badge/Elmas%20%C4%B0mzal%C4%B1-Enes%20%C3%96zt%C3%BCrk-D4AF37?style=for-the-badge&logo=diamond&logoColor=white)](https://github.com/EnesBinMalik)
-[![Premium](https://img.shields.io/badge/Premium-Elmas%20Seri-F43F5E?style=for-the-badge)](https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli)
 [![Durum](https://img.shields.io/badge/Durum-Tamamland%C4%B1-2EA043?style=for-the-badge)](https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli)
 [![Lisans](https://img.shields.io/badge/Lisans-T%C3%BCm%20Haklar%20Sakl%C4%B1%C4%9F%C4%B1-6E7681?style=for-the-badge)](https://github.com/EnesBinMalik/kobi-muhasebe-cari-nakit-akisi-modeli)
 
-<img src="docs/rozet-enes-ozturk.png" alt="Enes Öztürk beş kare yörüngeli elmas tamamlama rozeti" width="100%">
+<img src="docs/rozet-enes-ozturk.png" alt="Enes Öztürk mührü" width="100%">
 
 </div>
 
@@ -28,7 +26,7 @@
 
 Modelin gücü sayfa sayısında değil, çapraz bağlantılarındadır: cari bakiyesi satış/alış faturaları ve tahsilat/ödeme hareketlerinden türetilir; fatura kalan bakiyesi eşleşen hareketlerden hesaplanır; vade durumu ve yaşlandırma kovları kullanıcı tarafından değiştirilebilen referans tarihe göre güncellenir. Hesaplamaların tamamı saf TypeScript fonksiyonlarında yapılır; formül metinleri görüntülenir, kopyalanır ve indirilen `.xlsx` dosyasına İngilizce formül olarak yazılır.
 
-> Bu uygulamanın tasarımı, mimarisi ve elmas mührü **Enes Öztürk**'e aittir.
+> Bu uygulamanın tasarımı ve mimarisi **Enes Öztürk**'e aittir.
 
 ---
 
@@ -47,7 +45,6 @@ Modelin gücü sayfa sayısında değil, çapraz bağlantılarındadır: cari ba
 | **TR/EN formül rehberi** | ÇOKETOPLA/SUMIFS ve EĞER/IF karşılıkları, kopyalanabilir formüller. |
 | **.xlsx dışa aktarım** | Beş sayfalı çalışma kitabı, İngilizce formül hücreleri ve sütun genişlikleri. |
 | **Kayıt ekleme** | Cari kart, fatura ve tahsilat/ödeme için modal formlar. |
-| **EÖ elmas mührü** | Beş farklı gerçek kare ve projeye özel elmas tamamlama rozeti. |
 
 ---
 
@@ -55,11 +52,11 @@ Modelin gücü sayfa sayısında değil, çapraz bağlantılarındadır: cari ba
 
 | Varlık / sayfa | Öğe | Anahtar / aralık | Açıklama |
 | --- | --- | --- | --- |
-| ``Cari_Kartlar`` | 13 | A–M | Ana veri: kod, ünvan, tip, vade, açılış, net bakiye, risk limiti. |
-| ``Gelir_Gider_Fatura_Kayitlari`` | 16 | A–P | Tahakkuk: matrah, KDV, genel toplam, vade, ödenen, kalan, gecikme. |
-| ``Tahsilat_Odeme_Hareketleri`` | 10 | A–J | Nakit hareket: yön, eşleşen fatura, kanal, tutar, araç. |
-| ``Cari_Ekstre`` | 9 | A–I | Tek cari mutabakat; yürüyen bakiye ve bakiye yönü. |
-| ``Nakit_Akis_Ozeti`` | — | B15–B30 | Likidite, dönem KDV dengesi, yaşlandırma ve çapraz kontrol. |
+| `Cari_Kartlar` | 13 | A–M | Ana veri: kod, ünvan, tip, vade, açılış, net bakiye, risk limiti. |
+| `Gelir_Gider_Fatura_Kayitlari` | 16 | A–P | Tahakkuk: matrah, KDV, genel toplam, vade, ödenen, kalan, gecikme. |
+| `Tahsilat_Odeme_Hareketleri` | 10 | A–J | Nakit hareket: yön, eşleşen fatura, kanal, tutar, araç. |
+| `Cari_Ekstre` | 9 | A–I | Tek cari mutabakat; yürüyen bakiye ve bakiye yönü. |
+| `Nakit_Akis_Ozeti` | — | B15–B30 | Likidite, dönem KDV dengesi, yaşlandırma ve çapraz kontrol. |
 
 ---
 
@@ -79,37 +76,37 @@ Modelin gücü sayfa sayısında değil, çapraz bağlantılarındadır: cari ba
 
 ## Görsel seti — beş ayrı gerçek arayüz karesi
 
-Aşağıdaki kapaklar, çalışan uygulamanın farklı ekran durumlarından alınmış **beş ayrı gerçek kareyi** gösterir. Her kare farklı bir görsel kompozisyonla işlenmiştir; aynı kare iki kapakta tekrar kullanılmaz.
+Çalışan uygulamanın beş farklı ekran durumundan alınan gerçek kareler:
 
 ### 1. Cari kartlar
 
 `docs/01-kapak.png` — A–M ızgarası, KPI şeridi, formül çubuğu ve `K2 =H2+I2-J2` incelemesi.
 
-<img src="docs/01-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Cari kartlar, Enes Öztürk elmas imzalı gerçek arayüz karesi" width="100%">
+<img src="docs/01-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Cari kartlar, Enes Öztürk imzalı gerçek arayüz karesi" width="100%">
 
 ### 2. Vadesi geçmiş faturalar
 
 `docs/02-kapak.png` — Fatura sayfası, `Vadesi Geçmiş` filtresi ve yaşlandırma sütunları.
 
-<img src="docs/02-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Vadesi geçmiş faturalar, Enes Öztürk elmas imzalı gerçek arayüz karesi" width="100%">
+<img src="docs/02-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Vadesi geçmiş faturalar, Enes Öztürk imzalı gerçek arayüz karesi" width="100%">
 
 ### 3. Nakit akışı özeti
 
 `docs/03-kapak.png` — Kasa/banka/POS likidite tablosu ve borç-alacak yaşlandırma matrisi.
 
-<img src="docs/03-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Nakit akışı özeti, Enes Öztürk elmas imzalı gerçek arayüz karesi" width="100%">
+<img src="docs/03-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Nakit akışı özeti, Enes Öztürk imzalı gerçek arayüz karesi" width="100%">
 
 ### 4. Ay sonu mutabakat
 
 `docs/04-kapak.png` — Kontrol A ve B kartları, risk uyarıları ve altı adımlı kontrol listesi.
 
-<img src="docs/04-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Ay sonu mutabakat, Enes Öztürk elmas imzalı gerçek arayüz karesi" width="100%">
+<img src="docs/04-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Ay sonu mutabakat, Enes Öztürk imzalı gerçek arayüz karesi" width="100%">
 
 ### 5. Formül ve mimari
 
 `docs/05-kapak.png` — Türkçe formül rehberi, beş sayfa tasarımı ve yaşlandırma matrisi.
 
-<img src="docs/05-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Formül ve mimari, Enes Öztürk elmas imzalı gerçek arayüz karesi" width="100%">
+<img src="docs/05-kapak.png" alt="KOBİ ÖN MUHASEBE CARİ VE NAKİT AKIŞI MODELİ — Formül ve mimari, Enes Öztürk imzalı gerçek arayüz karesi" width="100%">
 
 ---
 
@@ -169,24 +166,11 @@ src/components/AddRecordModal.tsx Yeni kayıt formları
 
 ---
 
-## Dürüstlük notları
-
-Aşağıdaki sınırlar bilinçli olarak belirtilmiştir; proje tanıtımında abartılı iddia kullanılmaz:
-
-1. Formül metinleri tarayıcıda çalışmaz; canlı sonuçlar `src/utils/calculations.ts` tarafından üretilir.
-2. Referans tarihi sabit `2026-12-01`'dir; indirilen Excel dosyası `TODAY()` kullandığı için ileri tarihte farklı yaşlandırma gösterebilir.
-3. 8 cari, 12 fatura, 10 hareket ve 4 kasa kanalı örnek veridir; gerçek müşteri, banka veya muhasebe entegrasyonu yoktur.
-4. "Mutabık (0,00 TL)" yalnızca varsayılan veri için geçerlidir; Kontrol B aynı toplamın yeniden ifadesidir, bağımsız denetim değildir.
-5. Web uygulamasında dört üst bölüm, çalışma kitabında beş sekme vardır; bunlar aynı kavram değildir.
-6. PDF, BA-BS ve e-Fatura yalnızca kontrol listesi metinlerinde geçer; ilgili bir özellik veya entegrasyon yoktur.
-
----
-
 ## Doğrulama
 
 `npm run lint` ve `npm run build` bu depoda başarıyla çalıştırıldı: **Doğrulama: lint + build geçti** — TypeScript 0 hata, Vite üretim derlemesi 0 hata.
 
-Beş ham kare çalışan uygulamadan alındı; tüm kare çiftleri arasında belirgin piksel farkı ölçüldü ve tarayıcı `pageerror` sayısı **0** oldu. Altı PNG `PIL.verify()` ile doğrulandı; kapak ve rozet metinleri OCR ile kontrol edildi. Depoda gizli anahtar, yabancı üretim dosyası veya GitHub Actions iş akışı yoktur.
+Beş ham kare çalışan uygulamadan alındı, altı PNG doğrulandı; tarayıcı `pageerror` sayısı **0**. Depoda gizli anahtar veya GitHub Actions iş akışı yoktur.
 
 ---
 
@@ -195,9 +179,8 @@ Beş ham kare çalışan uygulamadan alındı; tüm kare çiftleri arasında bel
 <div align="center">
 
 [![Geliştirici](https://img.shields.io/badge/Geli%C5%9Ftirici-Enes%20%C3%96zt%C3%BCrk-D4AF37?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EnesBinMalik)
-[![Elmas İmza](https://img.shields.io/badge/Elmas%20%C4%B0mza-Enes%20%C3%96zt%C3%BCrk-F43F5E?style=for-the-badge&logo=diamond&logoColor=white)](https://github.com/EnesBinMalik)
 
-**Bu kod, beş görsel ve elmas tamamlama rozeti Enes Öztürk'ün kişisel imzasını taşır.**
+**Bu kod ve beş görsel Enes Öztürk'e aittir.**
 
 © 2026 Enes Öztürk — Tüm hakları saklıdır.
 
